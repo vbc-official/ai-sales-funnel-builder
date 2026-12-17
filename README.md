@@ -48,22 +48,11 @@ Copy `skills/ai-sales-funnel-builder/` into `~/.gemini/config/skills/`, `~/.clau
 
 1. **Structured AI Execution:** Loads the full operating manual in `skills/ai-sales-funnel-builder/SKILL.md` and bilingual templates in `skills/ai-sales-funnel-builder/references/templates.md`.
 2. **Input Schema Validation:** Validates required context fields (`goal`, `context`, `audience`, `outputFormat`) before execution.
-3. **5-Language CLI Tooling (`scripts/`):** Ships ready-to-run utilities in **Python, TypeScript, JavaScript, Shell, and PowerShell**.
 
 ### Sample Prompts / Câu lệnh mẫu
 - *"Launching a new product, course, SaaS, or e-commerce offer and needing a full TOFU-MOFU-BOFU funnel map"*
 - *"Designing a lead magnet and tripwire value ladder to lower customer acquisition cost (CAC)"*
 - *"Adding order bumps, one-click upsells (OCU), or downsells to increase Average Order Value (AOV)"*
-
-## Multi-Language CLI Runners (`scripts/`)
-
-| Language | File | Sample Commands |
-| :--- | :--- | :--- |
-| **Python** | `scripts/run_skill.py` | `python scripts/run_skill.py --template input.json` / `--validate input.json` |
-| **TypeScript** | `scripts/skill_runner.ts` | `node scripts/skill_runner.ts --validate input.json` |
-| **JavaScript** | `scripts/validate_skill.js` | `node scripts/validate_skill.js --template input.json` |
-| **Shell (Bash)** | `scripts/quickstart.sh` | `bash scripts/quickstart.sh --info` |
-| **PowerShell** | `scripts/Invoke-Skill.ps1` | `pwsh -File scripts/Invoke-Skill.ps1 -Mode Info` |
 
 ---
 
