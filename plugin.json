@@ -1,0 +1,18 @@
+{
+  "name": "ai-sales-funnel-builder",
+  "displayName": "AI Sales Funnel Builder - Map TOFU-MOFU-BOFU conversion funnels, lead magnets, upsells, and KPI benchmarks | Thiết kế phễu bán hàng đa tầng, mồi thu hút khách tiềm năng và kịch bản tăng giá trị đơn",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-sales-funnel-builder",
+  "homepage": "https://github.com/vbc-official/ai-sales-funnel-builder",
+  "description": "Map TOFU-MOFU-BOFU conversion funnels, lead magnets, upsells, and KPI benchmarks. Thiết kế phễu bán hàng đa tầng, mồi thu hút khách tiềm năng và kịch bản tăng giá trị đơn. Target: Growth Marketers, Founders / Nhà tiếp thị, Chủ doanh nghiệp.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Launching a new product, course, SaaS, or e-commerce offer and needing a full TOFU-MOFU-BOFU funnel map",
+    "Designing a lead magnet and tripwire value ladder to lower customer acquisition cost (CAC)",
+    "Adding order bumps, one-click upsells (OCU), or downsells to increase Average Order Value (AOV)"
+  ]
+}
