@@ -1,7 +1,7 @@
 ---
 name: ai-sales-funnel-builder
 description: >-
-  Use when applying AI Sales Funnel Builder: Map TOFU-MOFU-BOFU conversion funnels, lead magnets, upsells, and KPI benchmarks. / Thiết kế phễu bán hàng đa tầng, mồi thu hút khách tiềm năng và kịch bản tăng giá trị đơn.
+  Use when you need to map TOFU-MOFU-BOFU conversion funnels, lead magnets, upsells, and KPI benchmarks | Kích hoạt khi cần thiết kế phễu bán hàng đa tầng, mồi thu hút khách tiềm năng và kịch bản tăng giá trị đơn.
 ---
 
 # AI Sales Funnel Builder
