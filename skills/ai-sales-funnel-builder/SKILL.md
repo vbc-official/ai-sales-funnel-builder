@@ -1,15 +1,7 @@
 ---
 name: ai-sales-funnel-builder
-description: "Map TOFU-MOFU-BOFU conversion funnels, lead magnets, upsells, and KPI benchmarks. / Thiết kế phễu bán hàng đa tầng, mồi thu hút khách tiềm năng và kịch bản tăng giá trị đơn."
-metadata:
-  title: "AI Sales Funnel Builder"
-  group: "Global Bilingual"
-  target_users: "Growth Marketers, Founders / Nhà tiếp thị, Chủ doanh nghiệp"
-  menu_categories:
-    - "Marketing"
-    - "Business"
-    - "E-commerce"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Sales Funnel Builder: Map TOFU-MOFU-BOFU conversion funnels, lead magnets, upsells, and KPI benchmarks. / Thiết kế phễu bán hàng đa tầng, mồi thu hút khách tiềm năng và kịch bản tăng giá trị đơn.
 ---
 
 # AI Sales Funnel Builder
